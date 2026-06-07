@@ -1,0 +1,2 @@
+The EDA process provided valuable insights into the dataset, improved data quality, and helped identify important patterns and relationships. These findings can be used for business intelligence, reporting, and as a preparation step for machine learning and predictive analytics projects.
+The primary goal of EDA is to understand the dataset before applying statistical methods or machine learning models.
